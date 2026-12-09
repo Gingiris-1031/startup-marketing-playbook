@@ -1,3 +1,11 @@
+<!-- gingiris-hub:start -->
+<p align="center"><a href="https://tools.gingiris.com/skills/?utm_source=github&utm_medium=readme&utm_campaign=startup-marketing-playbook"><img src="https://raw.githubusercontent.com/Gingiris-1031/gingiris-skills/main/docs/assets/gingiris-skills-en.png" alt="Gingiris Skills — Make your next move." width="100%"></a></p>
+
+> **Part of [Gingiris Skills](https://github.com/Gingiris-1031/gingiris-skills)** — this repository is an archived mirror; the maintained version lives in the monorepo. 本仓库是归档镜像，最新版在主仓库。
+>
+> Install: `npx -y skills add Gingiris-1031/gingiris-skills --skill startup-marketing-playbook` · Free tool: [SaaS metrics calculator](https://tools.gingiris.com/tools/saas-metrics-calculator/?utm_source=github&utm_medium=readme&utm_campaign=startup-marketing-playbook) · [Skill page](https://tools.gingiris.com/skills/?utm_source=github&utm_medium=readme&utm_campaign=startup-marketing-playbook) · [Gingiris](https://gingiris.com)
+<!-- gingiris-hub:end -->
+
 # 🌿 Startup Marketing on a $0 Budget
 
 No money? Fine. Every tactic in this playbook costs exactly $0 — the currency is your time and creativity. Organic channels only:
@@ -30,4 +38,4 @@ MIT-0 — use freely, attribution optional.
 
 ---
 
-*Iris (生姜 Iris) · ex-COO @ AFFiNE · [gingiris.tools](https://gingiris.tools) · [ClawHub](https://clawhub.ai/gingiris-1031)*
+*Iris (生姜 Iris) · ex-COO @ AFFiNE · [tools.gingiris.com](https://tools.gingiris.com) · [ClawHub](https://clawhub.ai/gingiris-1031)*
